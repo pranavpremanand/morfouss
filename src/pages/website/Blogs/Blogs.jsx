@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import GetInTouch from "../../../components/common/GetInTouch";
 import blur1 from "../../../assets/images/figma-home/blur-1.png";
 import blur2 from "../../../assets/images/figma-home/blur-2.png";
-import { createUrlParam } from "../../../utils/helper";
 import { useState, useEffect } from "react";
 import { useBlogs } from "../../../hooks/useBlogs";
 import { CgSpinner } from "react-icons/cg";
@@ -140,35 +139,3 @@ const BlogCard = ({ item, index }) => {
     </Link>
   );
 };
-
-
-{/* <Link
-      to={`/insights/${item.slug}`}
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-      className="even:bg-white hover:even:bg-black hover:even:text-white even:text-black odd:bg-black odd:text-white hover:odd:bg-white hover:odd:text-black transition-all duration-500 group rounded-2xl overflow-hidden"
-    >
-      <img
-        src={item.imageUrl}
-        alt={item.categoryId.name}
-        className="aspect-square sm:aspect-[3.5/4] object-cover group-hover:brightness-75 transition-all duration-300"
-        loading="lazy"
-      />
-      <div className="pb-[0.09375rem] px-[0.09375rem] rounded-b-2xl group-hover:bg-gradient-to-tr from-[#7338AC] via-[#239CE4] to-[#87F3FF]">
-        <div
-          className={`p-[1.25rem] lg:p-5 space-y-[0.5rem] rounded-b-2xl transition-all duration-500 lg:space-y-2 ${
-            isHovered
-              ? index % 2 === 0
-                ? "bg-white text-black"
-                : "bg-black text-white"
-              : index % 2 === 0
-              ? "bg-black text-white"
-              : "bg-white text-black"
-          }`}
-        >
-          <p className="desc uppercase !text-sm">{item.categoryId.name}</p>
-          <p className="!font-bold desc lg:!text-lg">{item.title}</p>
-          <p className="line-clamp-3 desc">{item.excerpt}</p>
-        </div>
-      </div>
-    </Link> */}

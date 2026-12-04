@@ -3,7 +3,7 @@ import GetInTouch from "../../../components/common/GetInTouch";
 import blur1 from "../../../assets/images/blog-detail/left.png";
 import blur2 from "../../../assets/images/blog-detail/right.png";
 import { useBlogBySlug, useBlogs } from "../../../hooks/useBlogs";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { CgSpinner } from "react-icons/cg";
 import { Helmet } from "react-helmet-async";
 import AOS from "aos";

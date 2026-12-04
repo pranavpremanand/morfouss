@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import mobilePng from "../../../assets/images/figma-home/mobile-png.png";
 import transparentLogo from "../../../assets/images/logo/transparent-mask-logo.png";
-import logo from "../../../assets/images/logo/mask-logo.png";
 import { Link } from "react-router-dom";
 import CountUp from "react-countup";
 import GetInTouch from "../../../components/common/GetInTouch";
@@ -69,13 +68,14 @@ const HomePage = () => {
       }
     );
 
-    if (videoContainerRef.current) {
-      observer.observe(videoContainerRef.current);
+    const videoContainer = videoContainerRef.current;
+    if (videoContainer) {
+      observer.observe(videoContainer);
     }
 
     return () => {
-      if (videoContainerRef.current) {
-        observer.unobserve(videoContainerRef.current);
+      if (videoContainer) {
+        observer.unobserve(videoContainer);
       }
     };
   }, []);

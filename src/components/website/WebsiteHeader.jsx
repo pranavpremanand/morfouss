@@ -1,5 +1,4 @@
 import Drawer from "react-modern-drawer";
-import { Divide as Hamburger } from "hamburger-react";
 import { IoMdClose } from "react-icons/io";
 import React, { useState, useEffect } from "react";
 import { LogoImg, routes } from "../../content/constant";

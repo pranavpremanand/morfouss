@@ -1,4 +1,4 @@
-import React, { useRef, useState } from "react";
+import React, { useRef } from "react";
 import { allServices } from "../../../../content/constant";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";

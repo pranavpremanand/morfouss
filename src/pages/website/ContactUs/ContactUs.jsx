@@ -10,7 +10,6 @@ import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
 import LazyImage from "../../../components/common/LazyImage";
 import { useForm } from "react-hook-form";
 import axios from "axios";
-import toast from "react-hot-toast";
 
 const ContactUs = () => {
   const [selectedService, setSelectedService] = useState(null);
@@ -63,7 +62,6 @@ const ContactUs = () => {
 
       const payload = {
         body,
-        name: "KheyaMind AI",
         to: companyDetails.email,
         subject: data.subject,
         name: "Morfouss"
